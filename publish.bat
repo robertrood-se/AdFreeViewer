@@ -1,0 +1,1 @@
+pyinstaller --windowed --onefile --add-data "easylist.txt:." --name "AdFreeViewer" adfree_viewer.py

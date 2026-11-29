@@ -1,0 +1,1 @@
+curl -o easylist.txt https://easylist.to/easylist/easylist.txt
